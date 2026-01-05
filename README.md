@@ -79,6 +79,3 @@ Contributions are welcome! If you find a bug in the math implementation or want 
 
 *Created by Abhijeet Deshwal*
 
-```
-
-```
